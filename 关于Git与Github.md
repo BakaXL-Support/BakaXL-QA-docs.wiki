@@ -1,16 +1,17 @@
-# 基准
+## 基准
 Github的基本操作界面是repo(仓库)，大部分操作都是围绕着仓库而设立的
 下面这张图应该是打开链接第一眼看到的界面，这里也简单的列了一下，如果愿意的话可以在右上角点击`Sign up`按钮注册一个账号来使用(只需要用到邮箱，以及取个名字)
 ![](https://cdn-file.mou.best/pic/github/homework-note/wiki/%E6%9C%AA%E7%99%BB%E5%85%A5%E7%9A%84%E7%95%8C%E9%9D%A2%E7%AE%80%E4%BB%8B.jpg)
 
-# 注册
+## 注册
 其实除了下载代码和Release发行包以外，大部分操作都需要注册，所以建议注册一下:stuck_out_tongue_winking_eye:
 点一下右上角的`Sign Up`，在经过hosts修改操作后应该不会太卡了，进去后先输入邮箱，然后点击右边绿色的Continue便会弹出剩下的密码输入，如果出现了类似`Username XiaoMouz is not available.`的提示则代表这个用户名/邮箱已被占用，而密码最少要求8位起步，并且必须包含至少一个数字和一个小写字母，在注册完后会有一个邮件发送到你邮箱验证
 <br>
 ![](https://cdn-file.mou.best/pic/github/homework-note/wiki/Github%E6%B3%A8%E5%86%8C%E7%AE%80%E4%BB%8B.jpg)
 
-# 主要功能
-结合这张图[(点开)](https://cdn-file.mou.best/pic/github/homework-note/wiki/Github%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D.jpg)，对这些比较重要的功能进行一一讲解一下
+## 主要功能
+结合这张图
+![(点开)](https://cdn-file.mou.best/pic/github/homework-note/wiki/Github%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D.jpg)，对这些比较重要的功能进行一一讲解一下
 * **代码**:不言而喻，就是给你显示代码的地方
 * **本仓库的提议**:可以在此仓库提出疑问、代码bug和建议
 * **本仓库的拉取请求**:用于将你写的代码合并到仓库中(这个需要先fork下来然后发起请求合并，通过后才能合并进去)
@@ -22,7 +23,7 @@ Github的基本操作界面是repo(仓库)，大部分操作都是围绕着仓�
 * **Star**:当你喜欢这个仓库或者这个仓库帮到你的时候你可以点一个Star(快点我快点我)
 * **Fork**:复刻，将这个仓库复制到你的账户下，可以基于这个仓库来做更改然后提交
 
-# 分支
+## 分支
 这玩意可有的说了
 一个分支就是一个版本，而从该分支拉出去的代码不受main分支（主分支）的影响，在完成该分支的任务后可以讲这个分支和main分支合并，一般适用于多人协作开发
 <br>

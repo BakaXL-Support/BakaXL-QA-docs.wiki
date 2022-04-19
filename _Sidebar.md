@@ -1,1 +1,1 @@
-快来和我们一起改进BakaXL帮助文档吧![fork本仓库](https://github.com/BakaXL-Support/BakaXL-QA-docs/fork)
+快来和我们一起改进BakaXL帮助文档吧\t![fork本仓库](https://github.com/BakaXL-Support/BakaXL-QA-docs/fork)

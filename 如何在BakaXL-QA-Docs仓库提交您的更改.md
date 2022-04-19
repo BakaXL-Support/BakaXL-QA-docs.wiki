@@ -5,7 +5,8 @@
 通常情况下，为了保证内容不会出错，并且避免过于频繁的修改，我们都是通过先Fork(复刻)这个仓库，而后你自己的个人账户下会有这个仓库，在你自己的仓库中修改好main分支中你要更改的内容再通过Pull request(拉取请求)向我们的主仓库请求更新你的内容，当然，这些内容也会受到审查是否适宜为大众接受
 
 你还需要学习基础的Markdown语法，这些教学内容你可以在[Runoob](https://www.runoob.com/markdown/md-tutorial.html)中找到
-当然你也可以在Runoob学习Git [>>Runoob - Git教学](https://www.runoob.com/git/git-tutorial.html)
+当然你也可以在Runoob学习Git 
+[>>Runoob - Git教学](https://www.runoob.com/git/git-tutorial.html)
 我们也会在这里教你一些基础的语法
 
 ### Markdown

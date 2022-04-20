@@ -49,6 +49,17 @@ Markdown 和普通的 Office 文档差不多，只不过他不需要通过那些
 > 代码内容
 > ```
 
+### 提交更改
+当你觉得你的文档编写的差不多了的时候你可以通过发起 Pull request 来让我们接受你编辑后的文档，按照以下步骤
+1. 打开 [BakaXL 用户文档仓库的拉取请求页面](https://github.com/BakaXL-Support/BakaXL-QA-docs/pulls)
+2. 点击右上角绿色`New pull request`按钮
+3. 点击上方`compare across forks`超链接
+4. ![选择拉取远程库](https://user-images.githubusercontent.com/54032212/164271263-b328cc0f-5bf2-427d-8f04-38ea1729be06.png)
+5. 你应看到与上方一样的界面，而后在`head epository`下拉框中选择以你的用户名为前缀的`BakaXL-QA-docs`选项，大致长这样:`XiaoMouz/BakaXL-QA-docs`，XiaoMouz是我的用户名
+6. 然后你应该可以看到右侧的`Create pull request`按钮变成了可点状态
+7. 在 Title 一栏中写上`来自xx(你的用户名)的更改——添加了xxx(添加的内容)`，在 Leave a comment 中写上你主要变动的文档以及解决的问题
+8. 点击下方的`Create pull request`按钮即可
+
 以上便是关于文档的帮助内容以下是基本需要注意的注意事项
 
 ### 注意事项
@@ -56,6 +67,7 @@ Markdown 和普通的 Office 文档差不多，只不过他不需要通过那些
 - 所有的文档都在仓库目录的`/docs`目录下
 - 如果文档有相关的图片引用请务必以相对路径的方式引用(同时也就是说你必须将图片存在repo中而不是互联网)
 - 如非必要请勿编辑`readme.md`根目录的和`docs`目录的都不要更变，通常这些文档的更变都会经过交流群的协商
+![SbmlJptZEF](https://user-images.githubusercontent.com/54032212/164271204-287d4b82-cb93-4af3-9f95-eaba3ab9095d.png)
 
 > 更多需要注意的在文档中的写作规范中，所有规范以写作规范文档为准
 

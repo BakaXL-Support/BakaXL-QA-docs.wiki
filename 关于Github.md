@@ -11,7 +11,11 @@ Github的基本操作界面是repo(仓库)，大部分操作都是围绕着仓�
 
 ## 主要功能
 结合这张图
-![我图呢?我图没啦!](https://cdn-file.mou.best/pic/github/homework-note/wiki/Github%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D.jpg)，对这些比较重要的功能进行一一讲解一下
+
+![图片404](https://cdn-file.mou.best/pic/github/homework-note/wiki/Github%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D.jpg)
+
+对这些比较重要的功能进行一一讲解一下
+
 * **代码**:为你显示文件与文件目录的地方
 * **本仓库的提议**:可以在此仓库提出疑问、代码bug和建议
 * **本仓库的拉取请求**:用于将你写的代码合并到仓库中(这个需要先fork下来然后发起请求合并，通过后才能合并进去)，当然也可以反向拉取
